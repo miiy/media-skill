@@ -36,5 +36,8 @@ directory.
 - [`md-to-docx-skill`](md-to-docx-skill/README.md): turn markdown drafts into
   Chinese Word documents with cover page, TOC field, header/footer, and table and
   mermaid handling; optional LibreOffice PDF export
+- [`workbuddy-auto-signin-skill`](workbuddy-auto-signin-skill/README.md): install and run the
+  WorkBuddy auto sign-in script for daily check-in, Buddy travel rewards, and
+  growth-center tasks
 
 See each Skill's `README.md` for installation details and command examples.
